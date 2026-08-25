@@ -1,4 +1,4 @@
-import { afterEach, beforeEach, describe, expect } from '@jest/globals';
+import { afterEach, beforeEach, describe, expect, test } from '@jest/globals';
 import app from '../../app.js';
 import request from 'supertest';
 
@@ -56,9 +56,14 @@ describe('GET em /editoras/id', () => {
 });
 
 describe('PUT em /editoras/id', () => {
-    it('Deve alterar o campo nome', async () => {
+    test.each([
+        ['nome', { nome: 'Casa do Codigo' }],
+        ['cidade', { cidade: 'SP' }],
+        ['email', { email: 'cdc@cdc.com' }],
+    ])('Deve alterar o campo %s', async (chave, param) => {
         await request(app)
             .put(`/editoras/${idResposta}`)
+            .send(param)
             .expect(204);
     });
 });
