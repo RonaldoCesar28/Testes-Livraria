@@ -1,14 +1,13 @@
-# API Livraria
+# Livraria-2
 
-![Badge em Desenvolvimento](http://img.shields.io/static/v1?label=STATUS&message=EM%20DESENVOLVIMENTO&color=GREEN)
+![Badge em Desenvolvimento](http://img.shields.io/static/v1?label=STATUS&message=%20CONCLUIDO&color=GREEN)
 
 ## Resumo do projeto
 
-Projeto de API REST para prática de JavaScript.
-Livraria com sistema de cadastro e manejo de livros, autores e editoras.
+Projeto de Testes API REST para uma Livraria com sistema de cadastro e manejo de livros, autores e editoras.
 
 
-## Stack utilizada
+## 🚀 Tecnologias
 
 * `Node.js` v20.20.0
 * `express` v5.2.1,
@@ -17,42 +16,46 @@ Livraria com sistema de cadastro e manejo de livros, autores e editoras.
 * `jest` v30.4.2
 * `nodemon` v3.1.14
 * `eslint` v10.9.0
+* `supertest` v7.2.2
 
 
-## Instalação
+## 📂 Estrutura de Pastas e Arquivos do Projeto
 
 Este projeto já conta com o código necessário para subir a API em um servidor local:
 
 ```
-├── package.json
-├── package-lock.json
-├── README.md
-├── server.js
+├── node_modules
 ├── src
-│   ├── app.js
 │   ├── controllers
-│   │   └── livrosController.js
 │   │   └── autoresController.js
 │   │   └── editorasController.js
+│   │   └── livrosController.js
 │   ├── db
-│   │   ├── dbconfig.js
+│   │   └── dbconfig.js
 │   │   └── livraria.sqlite
 │   ├── models
-│   │   └── livro.js
 │   │   └── autor.js
 │   │   └── editora.js
-│   └── routes
-│       ├── autoresRoutes.js
-│       ├── editorasRoutes.js
-│       ├── index.js
-│       └── livrosRoutes.js
+│   │   └── livro.js
+│   ├── routes
+│   │   └── autoresRoutes.js
+│   │   └── editorasRoutes.js
+│   │   └── index.js
+│   │   └── livrosRoutes.js
+│   ├── test
+│   │   ├── models
+│   │   │   └── editora.test.js
+│   │   ├── routes
+│   │   │   └── editorasRoutes.test.js
+│   ├── app.js
+├── .gitignore
+├── eslint.config.js
+├── package-lock.json
+├── package.json
+├── populate.sql
+├── README.md
+├── server.js
 ```
-
-
-### Instalação do projeto
-* Baixe o repositório do projeto, navegue via terminal até a pasta e instale as dependências necessárias com `npm install`.
-* Confira se a pasta `node_modules` foi criada na raiz do projeto.
-
 
 ### Instalação dos drivers do SQLite (Linux Debian/Ubuntu)
 
@@ -73,18 +76,7 @@ O projeto já conta com uma base de dados configurada e populada com alguns dado
   SQLite version 3.53.4 2026-07-24 19:02:57
   Enter ".help" for usage hints.
   sqlite>
-  ```
-  
-  ### Instalação dos drivers do SQLite (Linux Debian/Ubuntu)
-
-Este projeto utiliza o SQLite como gerenciador de banco de dados SQL. O SQLite utiliza um arquivo, normalmente de extensão `.sqlite` ou `.db`, para guardar os dados.
-
-O projeto já conta com uma base de dados configurada e populada com alguns dados iniciais, localizado na pasta `src/db/livraria.sqlite`. Para utilizar estes dados é necessário ter os drivers do SQLite instalados localmente no computador; você pode seguir os passos abaixo para instalar e acessar os dados: 
-
-* Instalar o `sqlite` globalmente no computador:
-  `sudo apt update`
-  `sudo apt install sqlite3`
-  
+  ``` 
 
 ### Instalação dos drivers do SQLite (Windows)
 * Faça o download dos drivers SQLite na página: https://www.sqlite.org/download.html
@@ -98,11 +90,10 @@ O projeto já conta com uma base de dados configurada e populada com alguns dado
 				
 	 * Abra "Exibir configurações avançadas do Sistema" (Advanced System Properties). Painel de controle (Control Panel) > Sistema (System) > Configurações avançadas do Sistema (Advanced System Settings).
 	* Selecione "Variáveis de Ambiente"
-	* Em variáveis de sistema, selecione a variável PATH e clique em **Editar..** 
-	* **Adicione C:\sqlite3 ao final** e selecione a opção ok
+	* Em variáveis do sistema, selecione a variável PATH e clique em **Editar..** 
+	* **Clique em Novo e adicione C:\sqlite3** e selecione a opção ok
 
 [![Add sqlite3 to Windows PATH Variable ](https://storage.googleapis.com/static.configserverfirewall.com/images/windows10/sqlite3/sqlite3path.png)](https://storage.googleapis.com/static.configserverfirewall.com/images/windows10/sqlite3/sqlite3path.png)
-
 
 Depois execute o cmd como administrador e rode o comando ```sqlite3```
 
@@ -214,3 +205,6 @@ A API expõe os seguintes *endpoints* a partir da *base URL* `localhost:3000`:
 * Autenticação
 * Tratamento de erros
 * Validações
+
+## Desenvolvedor
+<img src="https://github.com/user-attachments/assets/c7a6e9ed-d509-4f2a-b857-c832d6973a54" width="120px"/><br>Ronaldo Cesar

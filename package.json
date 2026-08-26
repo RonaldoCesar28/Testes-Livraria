@@ -1,14 +1,16 @@
 {
-  "name": "api-livraria",
+  "name": "livraria-2",
   "version": "1.0.0",
-  "description": "",
+  "description": "testes-api-livraria",
   "main": "index.js",
   "scripts": {
     "dev": "nodemon server.js",
-    "test": "node --experimental-vm-modules node_modules/jest/bin/jest.js --verbose"
+    "test": "node --experimental-vm-modules node_modules/jest/bin/jest.js --verbose --detectOpenHandles",
+    "test:models": "node --experimental-vm-modules node_modules/jest/bin/jest.js src/test/models/editora.test.js --detectOpenHandles",
+    "test:routes": "node --experimental-vm-modules node_modules/jest/bin/jest.js src/test/routes/editorasRoutes.test.js --detectOpenHandles"
   },
   "keywords": [],
-  "author": "",
+  "author": "Ronaldo Cesar Alves Nogueira",
   "license": "ISC",
   "dependencies": {
     "express": "^5.2.1",
